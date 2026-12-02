@@ -9,9 +9,9 @@ html { scroll-behavior: smooth; }
 body.modern {
   --bg: #0e0f19; --card: #1d2828; --card2: #466060; --ink: #f7efe9; --muted: #81a684; --soft: #d6e4d8; --teal: #f8c7cc; --teal-soft: #81a684; --yellow: #f8c7cc; --gold: #57886c; --dark: #0e0f19; --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
   margin: 0; background: var(--bg); color: var(--ink); overflow-x: hidden;
-  font-family: "Funnel Sans", system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 15px; line-height: 1.5; -webkit-font-smoothing: antialiased;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
-.mono { font-family: "Funnel Sans", system-ui, sans-serif; }
+.mono { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
 img { max-width: 100%; } a { color: inherit; }
 :focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; border-radius: 6px; }
 .m-wrap { max-width: 1180px; margin: 0 auto; padding: 0 clamp(18px, 4vw, 48px) 70px; }
