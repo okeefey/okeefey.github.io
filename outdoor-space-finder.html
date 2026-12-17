@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Outdoor Space Finder | Owen O'Keefe</title>
+  <meta name="description" content="Outdoor Space Finder: a mobile app that brings park planning information for Toronto into one place, with mood-based discovery, comparison and arrival feedback.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap">
+  <link rel="stylesheet" href="osf.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      var c = sessionStorage.getItem('wipe');
+      if (c) { sessionStorage.removeItem('wipe'); document.documentElement.style.setProperty('--wipe', c); document.documentElement.classList.add('entering'); }
+    } catch (e) {}
+  </script>
+</head>
+<body class="osf">
+  <div class="wipe" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <div class="s-top"><a href="index.html" data-wipe="#d6d6d6">← Home</a><a href="bright-maps.html" data-wipe="#d6d6d6">Next project →</a></div>
+
+    <header class="phead">
+      <h1 class="s-title">Outdoor Space Finder</h1>
+      <p class="s-lede">Mobile app for choosing a Toronto park</p>
+    </header>
+    <dl class="facts">
+      <div><dt>Role</dt><dd>UX designer, researcher</dd></div>
+      <div><dt>Timeline</dt><dd>Sept - Dec 2026</dd></div>
+      <div><dt>Tools</dt><dd>Figma</dd></div>
+      <div><dt>Team</dt><dd>Team project, INF1611</dd></div>
+    </dl>
+
+    <!-- PROJECT OVERVIEW -->
+    <section class="sec reveal" aria-label="Project overview">
+      <h2>Project Overview</h2>
+      <div class="card">
+        <div class="overview">
+          <div>
+            <h3>Problem addressed</h3>
+            <p>Toronto has plenty of outdoor spaces, but the information needed to choose one is scattered across Google Maps, Strava, AllTrails, city booking pages and group chats. It is often outdated, so people only find out a space doesn’t suit them after they arrive: it’s crowded, the washrooms are closed, or the rules aren’t what they expected.</p>
+            <div class="fig-pink"><a href="img/osf-complaints.webp" target="_blank" rel="noopener"><img src="img/osf-complaints.webp" alt="Real complaints from Toronto park goers: Reddit posts about patio and skating reservations, a Global News headline on pressure on Toronto parks, and the City of Toronto online booking page"></a></div>
+          </div>
+          <div>
+            <h3>Intended audience</h3>
+            <p style="color:var(--soft)">Toronto residents who use outdoor spaces regularly.</p>
+            <h3 style="margin-top:22px">Main objectives</h3>
+            <ol class="objs">
+              <li>Bring planning information into one place</li>
+              <li>Match spaces to how someone feels and what they want to do</li>
+              <li>Make comparing spaces quick and easy, including practical details like parking and washrooms</li>
+            </ol>
+            <div class="tiles">
+              <div class="tile"><h4>Scope</h4><p>A mobile app prototype covering discovery, comparison, navigation and saved lists.</p></div>
+              <div class="tile plain"><h4>Deliverables</h4><p>Personas and journey maps, user flow, UI sketches, wireframes, and an interactive prototype tested and revised across two rounds of interviews.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS & METHODS -->
+    <section class="sec reveal" aria-label="Process and methods">
+      <h2>Process &amp; Methods</h2>
+      <div class="card">
+        <div class="groups">
+          <div class="grp g1">Research</div><div class="grp g2">Design</div><div class="grp g3">Test and iterate</div>
+          <div class="step"><i>1</i><b>Interviews</b><span>What people need from a park app</span></div>
+          <div class="step"><i>2</i><b>Personas + journey maps</b><span>Fred, Raya and Pete</span></div>
+          <div class="step"><i>3</i><b>User flow</b><span>Mapping the path to a decision</span></div>
+          <div class="step"><i>4</i><b>UI sketches</b><span>Exploring layouts and ideas</span></div>
+          <div class="step"><i>5</i><b>Wireframes</b><span>Structure and hierarchy</span></div>
+          <div class="step"><i>6</i><b>Interactive prototype</b><span>Clickable Figma prototype</span></div>
+          <div class="step"><i>7</i><b>Prototype interviews</b><span>Testing with real users</span></div>
+          <div class="step"><i>8</i><b>Updated prototype</b><span>Revised from feedback</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec reveal" aria-label="Interviews">
+      <h2>Interviews</h2>
+      <div class="card">
+        <p>Each participant’s experiences were vastly different, giving a varying range of criteria to enjoy, or even consider doing, their activity of choice.</p>
+        <p>A common obstacle mentioned by participants was the weather.</p>
+        <div class="quote k"><p>“I’m looking to experience something, have some unpredictability, have some fun things come up, maybe see some wildlife.”</p></div>
+        <div class="quote k"><p>“Well, it’s not very nice if it’s raining or freezing.”</p></div>
+        <p style="margin-top:18px">A majority of the participants interviewed mentioned that they found outdoor opportunities through word of mouth of friends or family, valuing other people’s input for recommendations. Tools used also included Google Maps, Reddit, and social media.</p>
+        <div class="quote r"><p>“And those hiking places I just discovered from the internet, for example, like the social media, like Reddit and maybe Instagram.”</p></div>
+      </div>
+    </section>
+
+    <section class="sec reveal" aria-label="Personas and journey maps">
+      <h2>Example: Personas + journey maps</h2>
+      <p class="lede">Three personas came out of the interviews: Fred, Raya the runner, and Park Pete. Each has a persona and a journey map.</p>
+      <div class="fig shadow"><a href="img/osf-raya.webp" target="_blank" rel="noopener"><img src="img/osf-raya.webp" alt="Persona and journey map for Raya the runner across five stages: search, compare, plan, check the weather and run"></a></div>
+    </section>
+
+    <section class="sec reveal" aria-label="User flow">
+      <h2>User Flow</h2>
+      <div class="fig shadow"><a href="img/osf-flow.webp" target="_blank" rel="noopener"><img src="img/osf-flow.webp" alt="User flow from opening the app, through filters and results, to comparing, navigating, the arrival check, rating and reporting"></a></div>
+    </section>
+
+    <section class="sec reveal" aria-label="UI sketches">
+      <h2>UI Sketches</h2>
+      <div class="fig shadow"><a href="img/osf-sketches.webp" target="_blank" rel="noopener"><img src="img/osf-sketches.webp" alt="Hand-drawn UI sketches of the detail page, results and landing page"></a></div>
+    </section>
+
+    <section class="sec reveal" aria-label="Wireframes">
+      <h2>Wireframes</h2>
+      <div class="fig dark"><a href="img/osf-wire.webp" target="_blank" rel="noopener"><img src="img/osf-wire.webp" alt="Concept A wireframes: find an outdoor space and leave feedback, from the landing page through results, detail, compare and the arrival check"></a></div>
+    </section>
+
+    <section class="sec reveal" aria-label="Interactive prototype">
+      <h2>Interactive Prototype: Example Pictures</h2>
+      <div class="fig shadow"><a href="img/osf-interactive.webp" target="_blank" rel="noopener"><img src="img/osf-interactive.webp" alt="Example screens of the interactive prototype: home, recommended, results, arrival, report, compare and saved lists"></a></div>
+    </section>
+
+    <section class="sec reveal" aria-label="Final prototype">
+      <h2>Final Prototype: Example Pictures</h2>
+      <div class="fig dark"><a href="img/osf-pfinal.webp" target="_blank" rel="noopener"><img src="img/osf-pfinal.webp" alt="Example screens of the final prototype with photo tiles and crowd tags: home, recommended for you, results, compare and park detail"></a></div>
+    </section>
+
+    <section class="sec reveal" aria-label="How the process evolved">
+      <h2>How the process evolved, a sneak peek</h2>
+      <div class="card"><div class="tblwrap"><table class="tbl">
+        <thead><tr><th>Stage</th><th>What changed</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Wireframe to prototype</td><td>Compare cut from 3 parks to 2; Edit rows added</td><td>Table was too dense on a phone screen</td></tr>
+          <tr><td>Interviews to final</td><td>Arrival rating, report and save merged into one page</td><td>Participants couldn’t find rating or save</td></tr>
+          <tr><td>Interviews to final</td><td>Navigate is a dark full width bar, Back is a small icon</td><td>Participants missed Navigate</td></tr>
+          <tr><td>Prototype to final</td><td>List cards became photo tiles with crowd tags</td><td>Crowd level easily visible at a glance</td></tr>
+        </tbody>
+      </table></div></div>
+    </section>
+
+    <section class="sec reveal" aria-label="Research to design">
+      <h2>What interviews and research told us, and what we built</h2>
+      <div class="card"><div class="tblwrap"><table class="tbl">
+        <thead><tr><th>Research finding</th><th>Design decision</th></tr></thead>
+        <tbody>
+          <tr><td>Participants wanted very different things</td><td>Mood filters: “What are you feeling like today?”</td></tr>
+          <tr><td>Weather was a common obstacle</td><td>24 hour weather strip on the detail page</td></tr>
+          <tr><td>Pete: wants crowd level before arrival</td><td>Crowd graph, NOW marker and crowd tags on cards</td></tr>
+          <tr><td>Raya: comparing trails takes many sources</td><td>Side by side Compare page</td></tr>
+          <tr><td>Outdated info caused bad surprises</td><td>“Check before you go” note on unconfirmed info</td></tr>
+          <tr><td>Pete: ask users to report how busy it is</td><td>Arrival check with rating and report</td></tr>
+        </tbody>
+      </table></div></div>
+    </section>
+
+    <!-- NOTABLE CONTRIBUTIONS -->
+    <section class="sec reveal" aria-label="Notable contributions">
+      <h2>Notable Contributions</h2>
+
+      <div class="panel pink">
+        <div class="ba">
+          <a href="img/osf-arrival.webp" target="_blank" rel="noopener"><img src="img/osf-arrival.webp" alt="Before and after of the arrival screen: a small Write Report button, then rating, comment and save together on one page"></a>
+          <div class="txt">
+            <h4>Failing to write a report</h4>
+            <p><b>Issue:</b> Rating and saving are hard to find, or to return to, once the arrival screen is closed. Users often rely on alternative routes or moderator prompts. P9 and P10 closed the arrival check page and returned to Home. P9 found another save option in Details. P10 spent time returning to the arrival screen to find Add to List.</p>
+            <p><b>Rationale:</b> Before, the arrival screen was a dead end. The rating and “Write Report” were a single small button, and closing the screen meant losing the path back to them. Now rating, comment, and save are on one page.</p>
+            <ul>
+              <li><b>Proximity.</b> Stars, question, and comment box are now one group, so users see rating and report as one task.</li>
+              <li><b>Similarity.</b> The heart looked like the close icon. “Add to your list” is now a labeled button that looks different.</li>
+              <li><b>Contrast and hierarchy.</b> The question is bold, and I removed the crowd tag and rating that competed with it.</li>
+              <li><b>Uniform connectedness.</b> The comment box is one bordered region, and the footer is a separate region for saving.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="ba" style="margin-top:clamp(20px,3vw,36px)">
+          <a href="img/osf-nav.webp" target="_blank" rel="noopener"><img src="img/osf-nav.webp" alt="Before and after of the detail page: Navigate to Park beside Back, then a dark full-width Navigate bar with a small back icon"></a>
+          <div class="txt">
+            <h4>Navigation button issue</h4>
+            <p><b>Issue:</b> Navigate is too hard to locate for some users. P10, P13, and P14 either struggled to, or did not hit the Navigate button.</p>
+            <p><b>Rationale:</b> Navigate is the main action, but it was in the same location as Back.</p>
+            <ul>
+              <li><b>Contrast and hierarchy.</b> Back is now a small icon, and Navigate is a dark full-width bar that passes the squint test.</li>
+              <li><b>Similarity.</b> Different elements should look different. A dark bar and a small icon now signal different roles.</li>
+              <li><b>Proximity.</b> Back moved away from Navigate, so users no longer read them as equal choices.</li>
+            </ul>
+          </div>
+        </div>
+        <h3>Addressed key prototype issues found in interviews.</h3>
+      </div>
+
+      <div class="panel grey">
+        <div class="style-row">
+          <a href="img/osf-style.webp" target="_blank" rel="noopener"><img src="img/osf-style.webp" alt="Style tile 4, Fresh, Grounded: colour palette, Inter typography, layout, interface elements and forest imagery"></a>
+          <span class="arrow" aria-hidden="true">→</span>
+          <img src="img/osf-s-home.webp" alt="The final home screen with the style applied: search field, mood filters, map and the recommended High Park card">
+        </div>
+        <h3>Made Stylistic Choices.</h3>
+      </div>
+
+      <div class="panel olive">
+        <div class="cols2" style="grid-template-columns:minmax(0,1fr)">
+          <a href="img/osf-persona.webp" target="_blank" rel="noopener"><img src="img/osf-persona.webp" alt="Persona card for Park Pete, a casual park enthusiast who wants somewhere quiet without many people" style="border-radius:14px"></a>
+          <a href="img/osf-journey.webp" target="_blank" rel="noopener"><img src="img/osf-journey.webp" alt="Park Pete journey map across five stages: find a trail, search more, choose and prepare, arrive at the trail, adjust the visit" style="border-radius:14px"></a>
+        </div>
+        <h3>Persona and Journey Map Creation.</h3>
+      </div>
+
+      <div class="note">
+        <p style="margin:0">We were originally unsure of what we wanted to focus on as a team, so I organized for our team to have a consultation session with the chair of the program. This is where we discussed our main ideas, where we had our conflicts, and then found an area that we wanted to focus on as a collaborative effort.</p>
+        <b>Helped guide the team in the right direction.</b>
+      </div>
+    </section>
+
+    <!-- KEY OUTCOMES -->
+    <section class="sec reveal" aria-label="Key outcomes">
+      <h2>Key outcomes</h2>
+      <h3 style="margin:0 0 10px;font-size:22px;font-weight:800">First Working Prototype</h3>
+      <div class="fig dark" style="margin-top:0"><a href="img/osf-first.webp" target="_blank" rel="noopener"><img src="img/osf-first.webp" alt="The first working prototype screens: home, recommended, results, detail, arrival, report, compare, add to list and edit rows"></a></div>
+      <h3 style="margin:28px 0 10px;font-size:22px;font-weight:800">Final Product</h3>
+      <div class="fig dark" style="margin-top:0"><a href="img/osf-final.webp" target="_blank" rel="noopener"><img src="img/osf-final.webp" alt="The final product: home, recommended for you with photo tiles, results with crowd tags, detail, compare places, saved lists and arrival"></a><figcaption>Changed tile layout, adjusted comparison page, and reduced down to one page.</figcaption></div>
+    </section>
+
+    <!-- SKILLS BUILT -->
+    <section class="sec reveal" aria-label="Skills built">
+      <h2>Skills built</h2>
+      <div class="card">
+        <h4>Teamwork</h4>
+        <ul>
+          <li>Meeting weekly as a team to decide what to work on, how to do it, and how to frame the project gave me a clearer view of UX design as a whole process.</li>
+          <li>Built the personas and journey maps from our interview research, then turned both rounds of interview feedback into specific design changes.</li>
+          <li>Collaborated together to make design decisions and how the app should feel in general.</li>
+        </ul>
+        <h4>Design Thinking and Problem Solving</h4>
+        <ul>
+          <li>Used design principles and processes learned throughout the practicum to elevate my design thinking and decision making when it comes to UX design, research, and teamwork.</li>
+        </ul>
+        <h4>Challenges and Successes</h4>
+        <ul>
+          <li><i>Success:</i> Built a consistent visual style, “Fresh, Grounded”, with a sage and cream palette and Inter type. It turned the prototype that we tested on into a final prototype with photo tiles and crowd tags that feel like an outdoor app.</li>
+          <li><i>Success:</i> Took inspiration from our interviews and wrote with the team the personas for Pete and Raya. Made neither an average or too specific persona.</li>
+          <li><i>Challenge:</i> Deciding on a specific problem statement to “solve”.</li>
+          <li><i>Challenge:</i> The participants wanted very different things from a park, from wildlife and surprises to dry weather and quiet. I added mood filters, but it was hard to serve everyone in one flow.</li>
+        </ul>
+        <h4>For next time</h4>
+        <ul>
+          <li>Build more initial reflection after each step into the process, so I have a running record of changes throughout.</li>
+          <li>Test the final style. I chose the “Fresh, Grounded” style from our own judgment, so I would interview people on it before calling it done.</li>
+          <li>Test earlier and more often. Rating, save and Navigate were easy until some of our participants tried them. Quick tests on the sketches and wireframes could have caught this before the prototype.</li>
+        </ul>
+        <h4>Going Forward</h4>
+        <ul>
+          <li>I would like to move forward by looking at the booking and reservation pain points, which the current scope leaves out.</li>
+          <li>Take the habit of tying each design change to a test finding into future HCI and product design work.</li>
+          <li>Test the final prototype by interviewing people on the style chosen.</li>
+          <li>Some sort of algorithm for mood, and what should be suggested.</li>
+          <li>Grow the mood filters. “Quiet park” and “Trail run” were just a placeholder set. I’d research which moods and activities people actually use and add them, such as patio and skating.</li>
+        </ul>
+      </div>
+    </section>
+
+    <a class="next" href="bright-maps.html" data-wipe="#d6d6d6"><small>Next project</small>Bright Maps</a>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
